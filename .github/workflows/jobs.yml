@@ -12,7 +12,7 @@ jobs:
    - name: validate html file
      run: test -f index.html
 
- validate-ja:
+ validate-js:
   runs-on: ubuntu-latest
 
 
@@ -35,7 +35,7 @@ jobs:
      run: node --check script.js
 
    - name: validate html file
-     run: npx html hint index.html
+     run: npx htmlhint index.html
 
 
 
